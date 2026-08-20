@@ -1,0 +1,97 @@
+<!-- تعريف مجموعة من الرموز (symbols) باستخدام SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+  <!-- رمز علامة الصح -->
+  <symbol id="check2" viewBox="0 0 16 16">
+    <path d="M13.854 3.646a.5.5 ..."/>
+  </symbol>
+
+  <!-- رمز نصف دائرة (يُستخدم كأيقونة الوضع التلقائي) -->
+  <symbol id="circle-half" viewBox="0 0 16 16">
+    <path d="M8 15A7 7 ..."/>
+  </symbol>
+
+  <!-- رمز القمر والنجوم (الوضع الداكن) -->
+  <symbol id="moon-stars-fill" viewBox="0 0 16 16">
+    <path d="M6 .278a.768 ..."/>
+    <path d="M10.794 3.148a.217 ..."/>
+  </symbol>
+
+  <!-- رمز الشمس (الوضع الفاتح) -->
+  <symbol id="sun-fill" viewBox="0 0 16 16">
+    <path d="M8 12a4 4 ..."/>
+  </symbol>
+</svg>
+
+<!-- زر تبديل الوضع (Theme Toggle) -->
+<div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle">
+  <button
+    class="btn btn-bd-primary py-2 dropdown-toggle d-flex align-items-center"
+    id="bd-theme"
+    type="button"
+    aria-expanded="false"
+    data-bs-toggle="dropdown"
+    aria-label="Toggle theme (auto)"
+  >
+    <!-- الأيقونة الحالية (افتراضي نصف دائرة للوضع التلقائي) -->
+    <svg class="bi my-1 theme-icon-active" width="1em" height="1em">
+      <use href="#circle-half"></use>
+    </svg>
+    <span class="visually-hidden" id="bd-theme-text">Toggle theme</span>
+  </button>
+
+  <!-- قائمة الخيارات (Light / Dark / Auto) -->
+  <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="bd-theme-text">
+    <!-- خيار الوضع الفاتح -->
+    <li>
+      <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="light">
+        <svg class="bi me-2 opacity-50 theme-icon" width="1em" height="1em">
+          <use href="#sun-fill"></use>
+        </svg>
+        Light
+        <svg class="bi ms-auto d-none" width="1em" height="1em">
+          <use href="#check2"></use>
+        </svg>
+      </button>
+    </li>
+
+    <!-- خيار الوضع الداكن -->
+    <li>
+      <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark">
+        <svg class="bi me-2 opacity-50 theme-icon" width="1em" height="1em">
+          <use href="#moon-stars-fill"></use>
+        </svg>
+        Dark
+        <svg class="bi ms-auto d-none" width="1em" height="1em">
+          <use href="#check2"></use>
+        </svg>
+      </button>
+    </li>
+
+    <!-- خيار الوضع التلقائي -->
+    <li>
+      <button type="button" class="dropdown-item d-flex align-items-center active" data-bs-theme-value="auto">
+        <svg class="bi me-2 opacity-50 theme-icon" width="1em" height="1em">
+          <use href="#circle-half"></use>
+        </svg>
+        Auto
+        <svg class="bi ms-auto d-none" width="1em" height="1em">
+          <use href="#check2"></use>
+        </svg>
+      </button>
+    </li>
+  </ul>
+</div>
+
+<!-- تعريف رموز إضافية (مثلاً أيقونة المنزل وأيقونة الأشخاص) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+  <!-- أيقونة المنزل -->
+  <symbol id="home" viewBox="0 0 16 16">
+    <path d="M8.354 1.146a.5.5 ..."/>
+  </symbol>
+
+  <!-- أيقونة الأشخاص داخل دائرة -->
+  <symbol id="people-circle" viewBox="0 0 16 16">
+    <path d="M11 6a3 3 ..."/>
+    <path d="M0 8a8 8 ..."/>
+  </symbol>
+</svg>

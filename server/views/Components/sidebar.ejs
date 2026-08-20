@@ -1,0 +1,53 @@
+<div
+  id="sidebarId"
+  class="position-relative d-flex flex-column flex-shrink-0 p-3 text-bg-dark sidebar"
+>
+  <!-- زر إغلاق الشريط الجانبي -->
+  <span style="right: 10px; top: 2px" class="position-absolute">
+    <button class="btn" onclick="toggleSidebar()">
+      <i class="bi bi-x-circle"></i> <!-- أيقونة إغلاق -->
+    </button>
+  </span>
+
+  <!-- شعار التطبيق واسم الموقع -->
+  <a
+    href="/"
+    class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none"
+  >
+    <i class="bi bi-lightning-charge"></i> <!-- أيقونة البرق -->
+    <span class="fs-4 sidebar-text">Social Posts</span>
+  </a>
+
+  <hr />
+
+  <!-- قائمة الروابط داخل الشريط الجانبي -->
+  <ul class="nav nav-pills flex-column mb-auto">
+    <!-- رابط الصفحة الرئيسية -->
+    <li class="nav-item">
+      <a 
+        href="/" 
+        class="nav-link text-white <%= currentPage === "index" ? "active" : "" %>" 
+        aria-current="page"
+      >
+        <i class="bi bi-house me-2"></i> <!-- أيقونة المنزل -->
+        <span class="sidebar-text"> Home </span>
+      </a>
+    </li>
+
+    <!-- رابط صفحة البوستات -->
+    <li>
+      <a 
+        href="/post" 
+        class="nav-link text-white <%= currentPage === "post" ? "active" : "" %>"
+      >
+        <i class="bi bi-plus-square me-2"></i> <!-- أيقونة إضافة -->
+        <span class="sidebar-text"> Post </span>
+      </a>
+    </li>
+  </ul>
+
+  <hr />
+</div>
+
+<!-- فاصل بين الشريط الجانبي والمحتوى -->
+<div class="b-example-divider b-example-vr"></div>
